@@ -15,7 +15,13 @@ This repository contains the following:
 This folder contains a single file - `core.objo`. This file must be loaded by the VM before any other code. You can see how it's used by inspecting the code in `ObjoScript.Compiler.TokeniseCore()`
 
 ### plugins
-Whilst ObjoScript itself does not require any external code / plugins to work, the dev harness (which showcases ObjoScript's features) does use a few plugins. These are described below:
+Whilst ObjoScript itself does not require any external code / plugins to work, the dev harness (which showcases ObjoScript's features) does use a few plugins. If you don't already have them, you'll need to copy them into Xojo's _Plugins_ folder and restart Xojo. These are described below:
 
 #### `#CoreClasses` and `TreeView`
-These are demo versions of Einhugur's excellent TreeView control. I use them in the dev harness to display the AST, call frame information in the debugger and the bytecode disassembly. If you compile the dev harness for production the plugin will present a message box saying that the app is compiled with a demo version of the plugin.
+These are demo versions of [Einhugur's excellent TreeView control][Einhugur]. I use them in the dev harness to display the AST, call frame information in the debugger and the bytecode disassembly. If you compile the dev harness for production the plugin will present a message box saying that the app is compiled with a demo version of the plugin.
+
+#### `TextInputCanvas`
+This is an open source plugin, again maintained by Einhugur software that serves as the basis for the code editor included in the repo. If you would like to use the code editor in non-ObjoScript projects, please consider purchasing it from [XUI Software].
+
+[Einhugur]: https://einhugur.com/Html/TreeView/index.html
+[XUI Software]: https://xui.software
