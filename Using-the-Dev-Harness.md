@@ -5,7 +5,7 @@ Once you have installed the required Xojo plugins (see [this page][repo contents
 ## IDE
 By default the app launches with a blank IDE window for you to enter some ObjoScript code. To run a script simply click the run button in the top corner of the window (a triangle). The output from the script will be shown in the bottom left text area.
 
-Once a script has run / is running, you can inspect the following uses the buttons in the top right of the window:
+Once a script has run / is running, you can inspect the following using the buttons in the top right of the window:
 
 **AST:**
 This will show the abstract syntax tree created by the parser.
