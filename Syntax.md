@@ -1,4 +1,4 @@
-ObjoScript is designed to be easy to pickup (it is being used in a game-making app for newcomers to programming) and expressive. It is heavily inspired by [Wren]. It's C-like (in that it is a curly braces language) but does not require semicolons after each statement.
+ObjoScript is designed to be easy to pickup and expressive. It is heavily inspired by [Wren]. It's C-like (in that it is a curly braces language) but does not require semicolons after each statement.
 
 Currently ObjoScript compiles scripts directly from source code into bytecode. It does not compile ahead of time. This _may_ change in the future to allow distribution of precompiled ObjoScript code.
 
@@ -55,13 +55,5 @@ var a = 10
 }
 System.print(a) // 10
 ```
-
-## Precedence & associativity
-
-ObjoScript mimics Wren's precedence and associativity. The full table (from loosest to tightest) is below:
-
-Precedence   |Operator     |Description                |Associativity
--------------|-------------|---------------------------|-------------
-1            | ()[].       | Grouping, Subscript, Call | Left
 
 [Wren]: https://wren.io
