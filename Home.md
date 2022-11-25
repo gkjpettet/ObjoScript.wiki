@@ -2,3 +2,5 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 
 - [Contents of the repo](https://github.com/gkjpettet/ObjoScript/wiki/Contents-of-the-repo)
 - [Using the dev harness](https://github.com/gkjpettet/ObjoScript/wiki/Using-the-Dev-Harness)
+- [Syntax](https://github.com/gkjpettet/ObjoScript/wiki/Syntax)
+- [Values](https://github.com/gkjpettet/ObjoScript/wiki/Values)
