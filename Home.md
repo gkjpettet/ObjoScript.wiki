@@ -1,1 +1,3 @@
-Welcome to the ObjoScript wiki!
+This wiki contains information about using ObjoScript within a Xojo app, using the dev harness as a playground for experimenting with ObjoScript and documentation of the language and core library.
+
+[Contents of the repo]
