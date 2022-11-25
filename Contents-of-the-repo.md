@@ -1,1 +1,21 @@
-Some content.
+This repository contains the following:
+
+1. The reference implementation of the ObjoScript compiler and virtual machine (VM) as a Xojo module.
+2. A comprehensive test suite.
+3. An interactive code editor and debugger.
+
+## Structure of the repo
+- **core library** (contains the core ObjoScript libary)
+- **plugins** (contains plugins required for the dev harness only)
+- **resources** (images, code editor theme, etc)
+- **src** (the Xojo project as source code)
+- **tests** (ObjoScripts and text files - part of the test suite)
+
+### core library
+This folder contains a single file - `core.objo`. This file must be loaded by the VM before any other code. You can see how it's used by inspecting the code in `ObjoScript.Compiler.TokeniseCore()`
+
+### plugins
+Whilst ObjoScript itself does not require any external code / plugins to work, the dev harness (which showcases ObjoScript's features) does use a few plugins. These are described below:
+
+#### `#CoreClasses` and `TreeView`
+These are demo versions of Einhugur's excellent TreeView control. I use them in the dev harness to display the AST, call frame information in the debugger and the bytecode disassembly. If you compile the dev harness for production the plugin will present a message box saying that the app is compiled with a demo version of the plugin.
