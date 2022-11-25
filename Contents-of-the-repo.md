@@ -23,5 +23,14 @@ These are demo versions of [Einhugur's excellent TreeView control][Einhugur]. I 
 #### `TextInputCanvas`
 This is an open source plugin, again maintained by Einhugur software that serves as the basis for the code editor included in the repo. If you would like to use the code editor in non-ObjoScript projects, please consider purchasing it from [XUI Software].
 
+#### resources
+This folder contains resources required by the demo app. It's mostly images but with some additional items like the theme for the code editor.
+
+#### src
+The source code can be found within this folder. The `dev harness` folder inside contains the Xojo project for the main desktop demo app. This has both the ObjoScript IDE as well as the test suite. It compiles and runs on macOS, Windows and Linux.
+
+#### tests
+There are two folders inside: `expected` and `source`. The `expected` folder contains `.txt` files with the expected results from running the scripts inside the `source` folder. Their contents is used by the test suite.
+
 [Einhugur]: https://einhugur.com/Html/TreeView/index.html
 [XUI Software]: https://xui.software
