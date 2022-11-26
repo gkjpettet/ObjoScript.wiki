@@ -57,14 +57,14 @@ var heroes = ["Iron Man", "Hulk", "Black Panther"]
 heroes[0] = "Spider-Man" // [Spider-Man, Hulk, Black Panther]
 ```
 
-It's a runtime error to set an element that is out of bounds. To increase the size of a list, use `add(_)` to append a single item to the end of the list:
+It's a runtime error to set an element that is out of bounds. To increase the size of a list, use `add(item)` to append a single item to the end of the list:
 
 ```objo
 var heroes = ["Iron Man", "Hulk", "Black Panther"]
 heroes.add("Spider-Man") // [Iron Man, Hulk, Black Panther, Spider-Man]
 ```
 
-You can insert an element at a specific index using `insert(_,_)`:
+You can insert an element at a specific index using `insert(index, item)`:
 
 ```objo
 var letters = ["a", "b", "c"]
@@ -88,9 +88,9 @@ System.print(combined)  // [a, b, c, d, e, f]
 ```
 
 ## Removing elements
-The opposite of `insert(_,_)` is `removeAt(_)`. This removes the element at the specified index and returns it.
+The opposite of `insert(index, item)` is `removeAt(index)`. This removes the element at the specified index and returns it.
 
-To remove a specific value, use `remove(_)`. This removes and returns the first matching value or returns `nothing` if the value wasn't found.
+To remove a specific value, use `remove(item)`. This removes and returns the first matching value or returns `nothing` if the value wasn't found.
 
 In both cases, the list is compacted to ensure there are no empty indices.
 
