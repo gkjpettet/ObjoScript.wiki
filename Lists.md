@@ -109,7 +109,7 @@ var list = [1, 2 ,3]
 list.clear() // []
 ```
 
-## Iterating over a list
+## Iterating over a list
 Since the `List` class implements the iterator protocol you can iterate over its contents with a `foreach` loop:
 
 ```objo
