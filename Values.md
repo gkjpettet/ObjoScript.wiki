@@ -1,7 +1,7 @@
 Values are the basic atomic object types that all other types derive from or are composed of. Like everything in ObjoScript, they too are objects.
 
 ## Nothing
-`nothing` is the equivalent of `Nil` in Xojo or `null` in other languages. It is an instance of the `Nothing` class.
+`nothing` is the equivalent of `Nil` in Xojo or `null` in other languages. It is an instance of the `Nothing` class. `nothing` represents the absence of a value. If you call a method that doesn't return a value you get `nothing` back.
 
 ## Booleans
 A boolean value can be either `true` or `false`. They are instances of the `Boolean` class.
@@ -34,4 +34,18 @@ To include a `"` inside a string literal you can escape it by preceding it by an
 
 ```objo
 "Hi ""Superman""" // Hi "Superman"
+```
+
+String literals can contain Unicode characters which are represented in two ways:
+
+1. A `\u` followed by four hex digits can be used to specify a Unicode code point:
+
+```objo
+"\u0041\u0b83\u00DE" // AஃÞ
+```
+
+2. A capital `\U` followed by eight hex digits allows Unicode code points outside of the basic multilingual plane:
+
+```objo
+"\U0001F64A\U0001F680" // 🙊🚀
 ```
