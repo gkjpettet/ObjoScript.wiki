@@ -4,3 +4,4 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 - [Using the dev harness](https://github.com/gkjpettet/ObjoScript/wiki/Using-the-Dev-Harness)
 - [Syntax](https://github.com/gkjpettet/ObjoScript/wiki/Syntax)
 - [Values](https://github.com/gkjpettet/ObjoScript/wiki/Values)
+- [Lists](https://github.com/gkjpettet/ObjoScript/wiki/Lists)
