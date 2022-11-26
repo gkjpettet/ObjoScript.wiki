@@ -6,3 +6,4 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 - [Values](https://github.com/gkjpettet/ObjoScript/wiki/Values)
 - [Lists](https://github.com/gkjpettet/ObjoScript/wiki/Lists)
 - [Maps](https://github.com/gkjpettet/ObjoScript/wiki/Maps)
+- [Functions](https://github.com/gkjpettet/ObjoScript/wiki/Functions)
