@@ -108,3 +108,17 @@ To remove everything from the list use the `clear()` method:
 var list = [1, 2 ,3]
 list.clear() // []
 ```
+
+## Iterating over a list
+Since the `List` class implements the iterator protocol you can iterate over its contents with a `foreach` loop:
+
+```objo
+var list = ["a", "b", "c"]
+
+foreach item in list {
+ System.print(item)
+}
+// a
+// b
+// c
+```
