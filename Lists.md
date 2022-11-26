@@ -64,7 +64,7 @@ var heroes = ["Iron Man", "Hulk", "Black Panther"]
 heroes.add("Spider-Man") // [Iron Man, Hulk, Black Panther, Spider-Man]
 ```
 
-You can insert an element at a specific index using `insert(_)`:
+You can insert an element at a specific index using `insert(_,_)`:
 
 ```objo
 var letters = ["a", "b", "c"]
@@ -88,7 +88,7 @@ System.print(combined)  // [a, b, c, d, e, f]
 ```
 
 ## Removing elements
-The opposite of `insert(_)` is `removeAt(_)`. This removes the element at the specified index and returns it.
+The opposite of `insert(_,_)` is `removeAt(_)`. This removes the element at the specified index and returns it.
 
 To remove a specific value, use `remove(_)`. This removes and returns the first matching value or returns `nothing` if the value wasn't found.
 
