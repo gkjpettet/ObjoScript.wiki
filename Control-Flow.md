@@ -165,7 +165,7 @@ while iter* = seq*.iterate(iter*) {
 }
 ```
 
-First, ObjoScript evaluates the sequence expression and stores it in a hidden variable (written `seq*`` in the example but in reality it doesn’t have a name you can use). It also creates a hidden “iterator” variable (`iter*`) and initialises it to nothing.
+First, ObjoScript evaluates the sequence expression and stores it in a hidden variable (written `seq*` in the example but in reality it doesn’t have a name you can use). It also creates a hidden “iterator” variable (`iter*`) and initialises it to nothing.
 
 Each iteration, it calls `iterate(_)` on the sequence, passing in the current iterator value (in the first iteration, it passes in `nothing`.) The sequence’s job is to take that iterator and advance it to the next element in the sequence. (Or, in the case where the iterator is `nothing`, to advance it to the first element). It then returns either the new iterator, or `false` to indicate that there are no more elements.
 
