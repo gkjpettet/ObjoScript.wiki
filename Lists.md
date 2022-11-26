@@ -7,7 +7,7 @@ Here is a list containing three elements of various types:
 ```
 
 ## Accessing elements
-Accessing an element in a list is done by calling the `subscript operator` on th elist with the (0-based) index of the element you want:
+Accessing an element in a list is done by calling the `subscript operator` on the list with the (0-based) index of the element you want:
 
 ```objo
 var heroes = ["Iron Man", "Hulk", "Black Panther"]
