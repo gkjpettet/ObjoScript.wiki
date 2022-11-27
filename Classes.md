@@ -1,6 +1,6 @@
 Every value in ObjoScript is an object and every object is an instance of a _class_. Even `true` and `false` are instances of a class (the `Boolean` class in this case).
 
-Classes define an objects behaviour and state. Behaviour is defined by _methods_ which live in the class. Every object of the same class supports the same methods. State is defined in _fields_, whose values are stored in each instance.
+Classes define an object's behaviour and state. Behaviour is defined by _methods_ which live on the class. Every object of the same class supports the same methods. State is defined in _fields_, whose values are stored in each instance.
 
 ## Defining a class
 Classes are created with the `class` keyword:
@@ -57,9 +57,12 @@ A setter has `= after the name, followed by a single parenthesised parameter:
 ```objo
 class Dog {
   owner=(who) {
-	System.print("I'm owned by " + owner)
+	System.print("I'm owned by " + who)
   }
 }
+
+var terrier = Dog()
+terrier.owner = "Garry" // I'm owned by Garry
 ```
 
 ### Operators
@@ -73,6 +76,9 @@ class Hero {
   System.print("Does negating a hero make them a villain?")
  }
 }
+
+var ironMan = Hero()
+-ironMan // Does negating a hero make them a villain?
 ```
 
 The following _infix_ operators can be implemented by your classes: `&`, `..`, `...`, `==`, `/`, `>`, `>=`, `>>`, `is`, `<`, `<=`, `<<`, `-`, `<>`, `%`, `|`, `+`, `*`.
@@ -81,24 +87,31 @@ Infix operator methods have a single parameter for the right-hand operand:
 
 ```objo
 class Hero {
- +(other) {
-  System.print("Adding two heroes together is a bit strange.") 
- }
+  +(other) {
+  System.print("Adding to a hero is a bit strange.") 
+  }
 }
+
+var ironMan = Hero()
+ironMan + 10 // 
 ```
 
 A subscript operator method puts the parameters inside square brackets. At least one and at most 255 parameters are permitted:
 
 ```objo
 class Hero {
- [index] {
-  System.print("Heroes are not lists!")
- }
- 
- [x, y] {
-  System.print("Heroes are not matrices either!")
- }
+  [index] {
+    System.print("index: " + index)
+  }
+
+  [x, y] {
+    System.print("x: " + x + ", y: " + y)
+  }
 }
+
+var ironMan = Hero()
+ironMan[1] // index: 1
+ironMan[5, 10] // x: 5, y: 10
 ```
 
 A subscript setter looks like a combination of a subscript operator and a setter:
@@ -109,6 +122,9 @@ class Hero {
   System.print("You can't stuff " + value + " into index " + index)
  }
 }
+
+var ironMan = Hero()
+ironMan[3] = "something" // You can't stuff something into index 3
 ```
 
 ## Method scope
@@ -166,7 +182,7 @@ Should `printName()` print "variable" or "Spider-Man"? The code within a method'
 ObjoScript uses the following approach to resolve a name inside a method:
 
 1. If there is a local variable inside the method with that name, that is used.
-2. If is method on `this` with the same name, use that.
+2. If it's method on `this` with the same name, use that.
 3. Otherwise we look for a global variable with the same name.
 
 So in the above example ObjoScript prints "Spider-Man".
@@ -221,7 +237,7 @@ Notice how we can have multiple constructors, each differing in their _arity_ (n
 A constructor returns the instance of the class being created, even if you don't explicitly use `return`. It's valid syntax to use `return` inside a constructor but it's an error to have an expression after the return.
 
 ## Fields
-All state stored in instances is stored in _fields_. Fields start with a underscore (`_`):
+All state stored in instances is stored in _fields_. Fields start with an underscore (`_`):
 
 ```objo
 class Rectangle {
@@ -233,7 +249,7 @@ Above `_width` and `_height` in the area getter refer to fields on the `Rectangl
 
 When a field name appears, ObjoScript looks up the field on the instance of that class. You cannot use fields outside of instance methods or constructors.
 
-Unlike variables, fields _are_ implicitly declared simply by assigning to them. If you access a field before it has been initialised then its value is `nothing`.
+Unlike variables, fields are implicitly declared simply by assigning to them. If you access a field before it has been initialised then its value is `nothing`.
 
 ### Encapsulation
 All fields are **private** in ObjoScript. You can only access an object's fields from within methods or constructors defined on that class. More prosaically if you want to make a property of an object visible **you need to define a method to expose it**:
@@ -279,7 +295,7 @@ System.print(r.width) // 40
 
 There are two important points we can deduce from the above:
 
-1. You cannot access fields from a superclass with a getter.
+1. You cannot access fields from a superclass without a getter.
 2. You cannot access fields on another instance of your own class.
 
 Whilst this might seem annoying it is a deliberate choice. A true object-oriented language keeps state tightly coupled to each object and ObjoScript adheres to this principle. You don't need to implement setters / getters for most or even any of an object's fields.
