@@ -12,5 +12,5 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 - [Classes](https://github.com/gkjpettet/ObjoScript/wiki/Classes)
 - [Method calls](https://github.com/gkjpettet/ObjoScript/wiki/Method-Calls)
 - [Embedding](https://github.com/gkjpettet/ObjoScript/wiki/Embedding)
-  - [Slots and handles](https://github.com/gkjpettet/ObjoScript/wiki/Slots-and-Handles)
+  - [Slots and handles](https://github.com/gkjpettet/ObjoScript/wiki/Slots-and-handles)
   - [Calling ObjoScript from Xojo](https://github.com/gkjpettet/ObjoScript/wiki/Calling-ObjoScript-from-Xojo)
