@@ -14,3 +14,4 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 - [Embedding](https://github.com/gkjpettet/ObjoScript/wiki/Embedding)
   - [Slots and handles](https://github.com/gkjpettet/ObjoScript/wiki/Slots-and-handles)
   - [Calling Xojo from ObjoScript](https://github.com/gkjpettet/ObjoScript/wiki/Calling-Xojo-from-ObjoScript)
+  - [Storing Xojo data](https://github.com/gkjpettet/ObjoScript/wiki/Storing-Xojo-data)
