@@ -11,3 +11,4 @@ This wiki contains information about using ObjoScript within a Xojo app, using t
 - [Control flow](https://github.com/gkjpettet/ObjoScript/wiki/Control-Flow)
 - [Classes](https://github.com/gkjpettet/ObjoScript/wiki/Classes)
 - [Method calls](https://github.com/gkjpettet/ObjoScript/wiki/Method-Calls)
+- [Embedding](https://github.com/gkjpettet/ObjoScript/wiki/Embedding)
