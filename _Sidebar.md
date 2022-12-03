@@ -1,4 +1,4 @@
-- [Contents of the repo](https://github.com/gkjpettet/ObjoScript/wiki/Contents-of-the-repo)
+- [Contents of the repository](https://github.com/gkjpettet/ObjoScript/wiki/Contents-of-the-Repository)
 - [Using the dev harness](https://github.com/gkjpettet/ObjoScript/wiki/Using-the-Dev-Harness)
 - [Syntax](https://github.com/gkjpettet/ObjoScript/wiki/Syntax)
 - [Values](https://github.com/gkjpettet/ObjoScript/wiki/Values)
