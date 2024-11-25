@@ -47,6 +47,7 @@ Var someVariable As Variant = vm.GetVariable("MyClass")
 The slot array is fine for moving small numbers of values between ObjoScript and Xojo but sometimes you need to move a large amount of data. The `List` class is great for this so the VM provides an easy way to create `List` instances from Xojo:
 
 ```xojo
+// This will create an empty list.
 Var emptyList As ObjoScript.Instance = vm.NewList()
 
 // Assume `items()` is a Variant or String array.
