@@ -13,7 +13,7 @@ Before you can use ObjoScript in a Xojo project you need to include two modules 
 The easiest way to get these dependencies into a Xojo project is to open up the ObjoScript project from the repo (`src/dev harness/ObjoScript.xojo_project`) and copy the folder `ObjoScript`, Then paste that folder into your own project. Finally, the VM needs access to the `objo.core` script file at runtime as it defines the core classes. The VM expects it to be copied into your app's `Resources` folder. You can do this by creating a "Copy Files" build script in the Xojo IDE. If you take a close look at the `ObjoScript.xojo_project` you'll see how it's done.
 
 ### The Objoscript module
-All classes (e.b. the lexer, parser, compiler and VM) required for ObjoScript can be found within this module. Additionally there are submodules which define the core library behaviour.
+All classes (e.g. the lexer, parser, compiler and VM) required for ObjoScript can be found within this module. Additionally there are submodules which define the core library behaviour.
 
 ### The `StringExtensions` module
 Various parts of the ObjoScript toolchain perform heavy string manipulation. This module contains extensions to Xojo's native String class to help with this. I chose to keep these in a separate module rather than bundle them into the `ObjoScript` module as I use them in other projects.
