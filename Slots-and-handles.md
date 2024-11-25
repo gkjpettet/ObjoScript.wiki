@@ -58,7 +58,7 @@ Var list As ObjoScript.Instance = vm.NewList(items)
 Slots are good for moving data between ObjoScript and Xojo but they have two limitations:
 
 1. **They are short-lived**. As soon as you execute more ObjoScript code the slot array is invalidated.
-2. **The only support primitive types**. 
+2. **They only support primitive types**. 
 
 To address these limitations, we have _call handles_. A call handle wraps a reference to a method on a particular class or instance. 
 
