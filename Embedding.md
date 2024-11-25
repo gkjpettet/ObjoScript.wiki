@@ -37,7 +37,7 @@ Var main As ObjoScript.Func = compiler.Compile(sourceCode)
 Whilst the above snippet would work fine if there were no errors in `sourceCode`, you should guard against user error:
 
 ```xojo
-Var func As ObjoScript.Func = compiler.Compile(sourceCode)
+Var func As ObjoScript.Func
 Try
   func = compiler.Compile(sourceCode)
 Catch le As ObjoScript.LexerException
