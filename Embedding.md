@@ -71,7 +71,7 @@ There are a handful of events that the VM can raise that you will likely want to
 ```xojo
 Var vm As New ObjoScript.VM
 
-// VMPRintDelegate is a Xojo method with the signature:
+// VMPrintDelegate is a Xojo method with the signature:
 // VMPrintDelegate(sender As ObjoScript.VM, s As String)
 AddHandler vm.Print, AddressOf VMPrintDelegate
 ```
