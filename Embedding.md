@@ -45,7 +45,7 @@ Catch le As ObjoScript.LexerException
 	
 Catch pe As ObjoScript.ParserException
   // One or more parsing errors occurred.
-  // These can be access though `compiler.ParserErrors()`.`
+  // These can be accessed though `compiler.ParserErrors()`.`
 
 Catch ce As ObjoScript.CompilerException
   // A compilation error occurred.
