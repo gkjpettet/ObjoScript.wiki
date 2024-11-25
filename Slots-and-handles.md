@@ -73,7 +73,7 @@ If gameEngine = Nil Then
 End If
 ```
 
-The we can create a handle for the update method:
+Then we can create a handle for the update method:
 
 ```xojo
 Var updateHandle As ObjoScript.CallHandle = vmCreateHandle("update(_)")
