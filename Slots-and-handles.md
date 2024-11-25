@@ -67,11 +67,10 @@ To create a call handle we need to put the receiver of the method (a class or in
 Let's say we have a static method called `update(delta)` on a class called `GameEngine` that we want to repeatedly call from Xojo. We first need to put the `GameEngine` class into slot 0:
 
 ```xojo
-If Not vm.GetVariableInSlot("GameEngine", 0) Then
+Var gameEngine AS ObjoScript.Klass = vm.GetVariable("GameEngine")
+If gameEngine = Nil Then
   // The VM can't find the `GameEngine` class.
 End If
-
-Var gameEngine As ObjoScript.Klass = vm.GetSlot(0)
 ```
 
 The we can create a handle for the update method:
