@@ -22,7 +22,7 @@ Various parts of the ObjoScript toolchain perform heavy string manipulation. Thi
 This is an ObjoScript script file. It contains definitions for the built-in types and all of the core library methods. The ObjoScript compiler compiles this script before your code and prepends it to your compiled code.
 
 ## Compiling ObjoScript code
-To compile ObjoScript source code, you an instance of an ObjoScript compiler:
+To compile ObjoScript source code, you create an instance of an ObjoScript compiler:
 
 ```xojo
 Var compiler As New ObjoScript.Compiler
