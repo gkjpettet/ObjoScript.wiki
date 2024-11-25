@@ -28,10 +28,10 @@ Writing to slots would be pointless if you also couldn't read them so ObjoScript
 Var value As Variant = vm.GetSlotValue(1) // Gets the value from slot 1.
 ```
 
-If you need a Xojo the VM can return a string representation of the object with this method:
+If you need a Xojo `String` specifically the VM can return a string representation of the object with this method:
 
 ```xojo
-Var s As String = vm.GetSlotAsSlot(1)
+Var s As String = vm.GetSlotAsString(1)
 ```
 
 ### Looking up variables
