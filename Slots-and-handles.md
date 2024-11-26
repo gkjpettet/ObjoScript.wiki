@@ -73,6 +73,11 @@ If gameEngine = Nil Then
 Else
   vm.SetSlot(0, gameEngine)
 End If
+
+// Alternatively you can use the VM's `SetGlobalToSlot()` convenience method:
+If Not vm.SetGlobalToSlot(0, "GameEngine") Then
+  // The VM can't find the `GameEngine` class.
+End If
 ```
 
 Then we can create a handle for the update method:
