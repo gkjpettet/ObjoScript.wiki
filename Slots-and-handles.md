@@ -83,7 +83,7 @@ End If
 Then we can create a handle for the update method:
 
 ```xojo
-Var updateHandle As ObjoScript.CallHandle = vmCreateHandle("update(_)")
+Var updateHandle As ObjoScript.CallHandle = vm.CreateHandle("update(_)")
 ```
 
 Now `updateHandle` is a permanent reference to the `update(_)` method on the `GameEngine` class. We can invoke it whenever we like. All we have to do is ensure that any arguments (in this case, there is one argument) are in the appropriate slots before invoking. Slot 1 is the first argument, slot 2 the second and so on:
