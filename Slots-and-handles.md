@@ -70,6 +70,8 @@ Let's say we have a static method called `update(delta)` on a class called `Game
 Var gameEngine AS ObjoScript.Klass = vm.GetVariable("GameEngine")
 If gameEngine = Nil Then
   // The VM can't find the `GameEngine` class.
+Else
+  vm.SetSlot(0, gameEngine)
 End If
 ```
 
